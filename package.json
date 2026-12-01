@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "next build --turbopack",
+    "clean": "rm -rf node_modules .next bun.lock",
     "dev": "next dev --turbopack",
     "format": "biome format --write",
     "lint": "biome check",
