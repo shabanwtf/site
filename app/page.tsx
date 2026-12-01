@@ -65,6 +65,11 @@ export default function Home() {
           Currently focused on mastering the latest web technologies and
           contributing to open-source projects that solve real-world problems.
         </p>
+        <p className="text-sm leading-relaxed">
+          <Link className="text-primary hover:underline" href="/facts">
+            A few facts about me
+          </Link>
+        </p>
       </div>
 
       <div className="cpx border-y border-dashed py-2">

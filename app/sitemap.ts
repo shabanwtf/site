@@ -4,12 +4,10 @@ import { SITE_HOME_URL } from "@/config/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const date = new Date().toISOString();
 
-  const routes = [
-    {
-      url: `${SITE_HOME_URL}`,
-      lastModified: date,
-    },
-  ];
+  const routes = ["", "/facts"].map((path) => ({
+    url: `${SITE_HOME_URL}${path}`,
+    lastModified: date,
+  }));
 
   return routes;
 }
