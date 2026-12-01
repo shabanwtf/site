@@ -1,16 +1,9 @@
 import type { Metadata } from "next";
-import {
-  SITE_DESCRIPTION,
-  SITE_HOME_URL,
-  SITE_NAME,
-  SITE_SHORT_DESCRIPTION,
-  SOCIAL_HANDLE,
-} from "@/config";
+import { SITE_NAME, SITE_URL, SOCIAL_HANDLE } from "@/config";
 
 interface ConstructMetadataProps {
   canonicalUrl?: string;
   description?: string;
-  fullTitle?: string;
   image?: string | null;
   keywords?: string[];
   manifest?: string | URL | null;
@@ -22,8 +15,7 @@ interface ConstructMetadataProps {
 
 export function constructMetadata({
   title,
-  fullTitle,
-  description = SITE_DESCRIPTION,
+  description,
   image,
   video,
   url,
@@ -33,20 +25,9 @@ export function constructMetadata({
   keywords,
 }: ConstructMetadataProps = {}): Metadata {
   return {
-    title:
-      fullTitle ||
-      (title
-        ? `${title} | ${SITE_NAME}`
-        : `${SITE_NAME} - ${SITE_SHORT_DESCRIPTION}`),
+    title,
     description,
-    keywords: [
-      SITE_NAME,
-      "Shadcn UI",
-      "UI",
-      "Components",
-      "Blocks",
-      ...(keywords || []),
-    ],
+    keywords: [SITE_NAME, ...(keywords || [])],
     openGraph: {
       title,
       description,
@@ -70,7 +51,7 @@ export function constructMetadata({
       }),
       creator: `@${SOCIAL_HANDLE}`,
     },
-    metadataBase: new URL(SITE_HOME_URL),
+    metadataBase: new URL(SITE_URL),
     ...((url || canonicalUrl) && {
       alternates: {
         canonical: url || canonicalUrl,
