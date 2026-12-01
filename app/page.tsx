@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MY_HANDLE } from "@/config/site";
+import { SOCIAL_HANDLE } from "@/config";
 
 const START_YEAR = 2023;
 
@@ -16,7 +16,7 @@ const works = [
     tagline: "joind in Fed 2025",
     description:
       "I am an ambassador at 21st.dev. I contribute to the community by sharing my components and knowledge with others.",
-    url: `https://21st.dev/community/${MY_HANDLE}`,
+    url: `https://21st.dev/community/${SOCIAL_HANDLE}`,
   },
   {
     title: "Ilhaf",
@@ -118,7 +118,7 @@ export default function Home() {
           I’m also active on{" "}
           <a
             className="text-primary hover:underline"
-            href={`https://x.com/${MY_HANDLE}`}
+            href={`https://x.com/${SOCIAL_HANDLE}`}
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -130,7 +130,7 @@ export default function Home() {
           Or, if you’d like to chat, you can{" "}
           <a
             className="text-primary hover:underline"
-            href={`https://cal.com/${MY_HANDLE}/10min`}
+            href={`https://cal.com/${SOCIAL_HANDLE}/10min`}
             rel="noopener noreferrer"
             target="_blank"
           >
@@ -142,7 +142,7 @@ export default function Home() {
           you can also Follow me on{" "}
           <a
             className="text-primary hover:underline"
-            href={`https://www.youtube.com/@${MY_HANDLE}`}
+            href={`https://www.youtube.com/@${SOCIAL_HANDLE}`}
             rel="noopener noreferrer"
             target="_blank"
           >

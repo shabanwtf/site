@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { WordmarkIcon } from "@/components/logo";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { SITE_NAME } from "@/config/site";
+import { SITE_NAME } from "@/config";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { useScroll } from "@/hooks/use-scroll";
 import { cn } from "@/lib/utils";

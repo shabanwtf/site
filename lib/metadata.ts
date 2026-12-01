@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import {
-  MY_HANDLE,
   SITE_DESCRIPTION,
   SITE_HOME_URL,
   SITE_NAME,
   SITE_SHORT_DESCRIPTION,
-} from "@/config/site";
+  SOCIAL_HANDLE,
+} from "@/config";
 
 interface ConstructMetadataProps {
   canonicalUrl?: string;
@@ -68,7 +68,7 @@ export function constructMetadata({
       ...(video && {
         player: video,
       }),
-      creator: `@${MY_HANDLE}`,
+      creator: `@${SOCIAL_HANDLE}`,
     },
     metadataBase: new URL(SITE_HOME_URL),
     ...((url || canonicalUrl) && {
